@@ -310,13 +310,25 @@ button {
 }
 
 .portrait {
-  width: 100%;
-  height: auto;
+  width: 136px;
   aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 12px;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 50%;
   border: 1px solid var(--border);
   background: var(--surface-hover);
+}
+
+.portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.22);
+  transform-origin: center top;
+}
+
+@media (min-width: 1024px) {
+  .portrait { width: 176px; }
 }
 
 #inicio h1 {
