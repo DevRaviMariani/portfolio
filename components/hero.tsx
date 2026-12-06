@@ -6,7 +6,7 @@ import { socialLinks } from "@/lib/constants";
 
 export function Hero() {
   return (
-    <section id="inicio" className="container-shell grid min-h-svh scroll-mt-20 items-center gap-14 pb-16 pt-28 lg:grid-cols-[1.08fr_.92fr] lg:gap-20 lg:py-28">
+    <section id="inicio" className="container-shell grid min-h-svh scroll-mt-20 items-center gap-14 pb-16 pt-28 lg:grid-cols-[1.08fr_.92fr] lg:items-start lg:gap-20 lg:py-28">
       <div className="max-w-3xl">
         <p className="eyebrow">DESENVOLVEDOR DE SOFTWARE</p>
         <h1 className="mt-7 text-[clamp(2.75rem,7vw,4.75rem)] font-medium leading-[.98] tracking-[-0.06em] text-balance">
