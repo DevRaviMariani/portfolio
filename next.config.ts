@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   basePath: isGitHubPages ? "/portfolio" : "",
   assetPrefix: isGitHubPages ? "/portfolio/" : undefined,
   images: { unoptimized: true },
+  env: { NEXT_PUBLIC_PORTFOLIO_BASE_PATH: isGitHubPages ? "/portfolio" : "" },
 };
 
 export default nextConfig;

@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -14,11 +16,11 @@
 }
 
 :root {
-  --background: #fafafa;
+  --background: #fff;
   --surface: #ffffff;
   --surface-hover: #f4f4f5;
   --foreground: #18181b;
-  --muted: #71717a;
+  --muted: #62626e;
   --border: #e4e4e7;
   --accent: #2563eb;
   --accent-hover: #3b82f6;
@@ -159,82 +161,6 @@ button {
   padding-bottom: 0.3rem;
 }
 
-.hero-visual {
-  position: relative;
-  min-height: 590px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  background:
-    radial-gradient(circle at 82% 12%, var(--accent-soft), transparent 32%),
-    var(--surface);
-}
-
-.hero-grid {
-  position: absolute;
-  inset: 0;
-  opacity: 0.55;
-  background-image:
-    linear-gradient(var(--border) 1px, transparent 1px),
-    linear-gradient(
-      90deg,
-      var(--border) 1px,
-      transparent 1px
-    );
-  background-size: 48px 48px;
-  mask-image: linear-gradient(to bottom, black, transparent 72%);
-}
-
-.hero-panel {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  padding: clamp(1.5rem, 4vw, 2.5rem);
-}
-
-.hero-panel-head,
-.hero-panel-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-family: var(--font-geist-mono), monospace;
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  color: var(--muted);
-}
-
-.hero-status { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--foreground); }
-.hero-status i { width: 6px; height: 6px; border-radius: 999px; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
-
-.hero-panel-mark {
-  margin-top: clamp(3.5rem, 9vw, 6rem);
-  font-size: clamp(5rem, 12vw, 8.5rem);
-  font-weight: 550;
-  line-height: 0.8;
-  letter-spacing: -0.1em;
-}
-
-.hero-panel-mark span { color: var(--accent); }
-
-.hero-panel-statement {
-  max-width: 25rem;
-  margin-top: 2.25rem;
-  font-size: clamp(1.25rem, 2.7vw, 1.6rem);
-  font-weight: 500;
-  line-height: 1.2;
-  letter-spacing: -0.035em;
-}
-
-.hero-panel-list { margin-top: auto; border-top: 1px solid var(--border); }
-.hero-panel-list > div { display: grid; grid-template-columns: minmax(105px, .38fr) 1fr; gap: 1.25rem; border-bottom: 1px solid var(--border); padding-block: 1rem; }
-.hero-panel-list dt { font-family: var(--font-geist-mono), monospace; font-size: .65rem; letter-spacing: .1em; color: var(--muted); }
-.hero-panel-list dd { margin: 0; font-size: .875rem; font-weight: 500; }
-
-.hero-panel-foot { justify-content: flex-start; gap: .65rem; margin-top: 1.5rem; }
-.hero-panel-foot i { width: 18px; height: 1px; background: var(--border); }
-
 .expertise-card {
   position: relative;
   min-height: 360px;
@@ -278,6 +204,7 @@ button {
 }
 
 .technology-item {
+  color: var(--foreground);
   display: inline-flex;
   min-height: 44px;
   align-items: center;
@@ -347,8 +274,6 @@ button {
 
 @media (max-width: 767px) {
   .container-shell { width: min(calc(100% - 40px), 1280px); }
-  .hero-visual { min-height: 520px; }
-  .hero-panel-list > div { grid-template-columns: 1fr; gap: .35rem; }
   .expertise-card { min-height: 320px; }
   .stack-row { grid-template-columns: 1fr; gap: 0.8rem; padding-block: 1.5rem; }
   .stack-row:hover { padding-inline: 0; }
@@ -364,10 +289,12 @@ button {
     -webkit-backdrop-filter: blur(18px);
   }
 
-  .site-header button:focus-visible { outline: none; }
+  #mobile-menu { max-height: calc(100dvh - 4.5rem); overflow-y: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
+
   html {
     scroll-behavior: auto;
   }
@@ -381,3 +308,27 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+.portrait {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-hover);
+}
+
+#inicio h1 {
+  font-family: Georgia, serif;
+}
+
+.portrait-caption dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr));
+  gap: .6rem;
+  padding-top: .85rem;
+  font-size: .82rem;
+}
+.portrait-caption dt { color: var(--muted); }
+.portrait-caption dd { font-weight: 550; }

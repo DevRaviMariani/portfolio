@@ -1,13 +1,13 @@
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { HeroVisual } from "@/components/hero-visual";
-import { Reveal } from "@/components/reveal";
+import Link from "next/link";
 import { socialLinks } from "@/lib/constants";
 
 export function Hero() {
   return (
     <section id="inicio" className="container-shell grid min-h-svh scroll-mt-20 items-center gap-14 pb-16 pt-28 lg:grid-cols-[1.08fr_.92fr] lg:gap-20 lg:py-28">
-      <Reveal className="max-w-3xl">
+      <div className="max-w-3xl">
         <p className="eyebrow">DESENVOLVEDOR DE SOFTWARE</p>
         <h1 className="mt-7 text-[clamp(2.75rem,7vw,4.75rem)] font-medium leading-[.98] tracking-[-0.06em] text-balance">
           Ravi Mariani<span className="text-accent">.</span>
@@ -26,6 +26,7 @@ export function Hero() {
             <a href={socialLinks.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight className="size-4" aria-hidden="true" /></a>
           </Button>
         </div>
+        <Link className="mt-7 inline-flex min-h-11 items-center gap-2 font-medium text-accent underline underline-offset-4" href="/pesquisa/">Explorar minha pesquisa <ArrowUpRight className="size-4" aria-hidden="true" /></Link>
         <dl className="mt-10 grid max-w-2xl gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2">
           <div className="bg-background p-4 sm:p-5">
             <dt className="font-mono text-xs uppercase tracking-[.12em] text-accent">Para oportunidades</dt>
@@ -36,10 +37,10 @@ export function Hero() {
             <dd className="mt-2 text-sm leading-relaxed text-muted-foreground">Capacidade de entender problemas e construir soluções para a web.</dd>
           </div>
         </dl>
-      </Reveal>
-      <Reveal delay={0.08} className="mx-auto w-full max-w-xl lg:max-w-none">
+      </div>
+      <div className="mx-auto w-full max-w-xl lg:max-w-none">
         <HeroVisual />
-      </Reveal>
+      </div>
     </section>
   );
 }

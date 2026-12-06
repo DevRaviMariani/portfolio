@@ -1,7 +1,8 @@
 export const navigation = [
   { label: "Sobre", href: "#sobre" },
   { label: "Atuação", href: "#atuacao" },
-  { label: "Projetos", href: "#projetos" },
+  { label: "Projetos", href: "/projetos/" },
+  { label: "Pesquisa", href: "/pesquisa/" },
   { label: "Stack", href: "#stack" },
   { label: "Experiência", href: "#experiencia" },
   { label: "Contato", href: "#contato" },

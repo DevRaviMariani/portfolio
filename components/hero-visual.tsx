@@ -1,35 +1,18 @@
+import Image from "next/image";
+import portrait from "@/public/ravi-mariani.webp";
+
 export function HeroVisual() {
   return (
-    <aside className="hero-visual" aria-label="Resumo profissional atual">
-      <div className="hero-grid" />
-      <div className="hero-panel">
-        <div className="hero-panel-head">
-          <span>PERFIL / 2026</span>
-          <span className="hero-status"><i /> EM EVOLUÇÃO</span>
-        </div>
-
-        <div className="hero-panel-mark" aria-hidden="true">RM<span>.</span></div>
-        <p className="hero-panel-statement">Software construído com clareza, contexto e evolução contínua.</p>
-
-        <dl className="hero-panel-list">
-          <div>
-            <dt>ATUAÇÃO ATUAL</dt>
-            <dd>Sites e sistemas na SEMIT</dd>
-          </div>
-          <div>
-            <dt>FORMAÇÃO</dt>
-            <dd>ADS — UCSAL · 3/5</dd>
-          </div>
-          <div>
-            <dt>INTERESSES</dt>
-            <dd>AIED · Sistemas de IA · Ambiente web</dd>
-          </div>
+    <figure>
+      <Image src={portrait} alt="Retrato de Ravi Mariani" className="portrait"
+        sizes="(max-width: 1023px) 90vw, 480px" preload />
+      <figcaption className="portrait-caption">
+        <dl>
+          <div><dt>Atuação atual</dt><dd>Sites e sistemas na SEMIT</dd></div>
+          <div><dt>Formação</dt><dd>ADS · UCSAL · 3/5</dd></div>
+          <div><dt>Interesses</dt><dd>AIED, sistemas de IA e ambiente web</dd></div>
         </dl>
-
-        <div className="hero-panel-foot" aria-hidden="true">
-          <span>APRENDER</span><i /><span>CONSTRUIR</span><i /><span>EVOLUIR</span>
-        </div>
-      </div>
-    </aside>
+      </figcaption>
+    </figure>
   );
 }
