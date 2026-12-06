@@ -155,14 +155,14 @@ export const fundamentals: Topic[] = [
 export const applied: Topic[] = [
   {
     id: "conecta", title: "Conecta Salvador",
-    intro: "O programa é o objeto empírico da pesquisa. A COGEL descreve acesso gratuito à internet por Wi-Fi em praças públicas.",
+    intro: "O programa é o objeto empírico da pesquisa. A Companhia Salvador Cidade Inteligente (SMART) descreve acesso gratuito à internet por Wi-Fi em praças públicas.",
     items: [
-      ["O que a COGEL relata", "Oferta de acesso sem fio em espaços públicos e ações de avaliação do serviço."],
+      ["O que a SMART relata", "Oferta de acesso sem fio em espaços públicos e ações de avaliação do serviço."],
       ["O que o artigo examina", "Posições cadastrais, distribuição pelos 171 bairros e condições para possível articulação digital."],
       ["Unidade empírica", "Registro georreferenciado. A operação do equipamento, a unicidade do local e o alcance do sinal dependem de validações próprias."],
     ],
     takeaway: "O estudo descreve a presença cadastral no recorte territorial.",
-    source: "Manuscrito, seções 1 e 3. COGEL (2025), p. 24–25, e CONDER (2025).",
+    source: "Manuscrito, seções 1 e 3. Relatório institucional de 2025 citado no manuscrito, p. 24–25, e CONDER (2025).",
   },
   {
     id: "pergunta", title: "A pergunta de pesquisa",
@@ -284,7 +284,7 @@ export const applied: Topic[] = [
 
 export const mindMap = [
   { title: "De onde parte a pesquisa?", branches: [
-    ["Objeto e contexto", "O programa Conecta Salvador é descrito pela COGEL como oferta de Wi-Fi público. O estudo analisa os registros georreferenciados.", "conecta"],
+    ["Objeto e contexto", "A SMART descreve o programa Conecta Salvador como oferta de Wi-Fi público. O estudo analisa os registros georreferenciados.", "conecta"],
     ["Problema científico", "Entender as condições de contribuição da conectividade para arquiteturas digitais urbanas.", "pergunta"],
   ] },
   { title: "O que se pretende responder?", branches: [
