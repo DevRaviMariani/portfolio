@@ -19,7 +19,7 @@ export function Experience() {
                 {[
                   { value: "40+", label: "sites institucionais em manutenção e evolução" },
                   { value: "20+", label: "sites com correções de indexação" },
-                  { value: "10+", label: "treinamentos e apresentações, incluindo 5 de destaque" },
+                  { value: "10+", label: "treinamentos e apresentações" },
                 ].map((result) => (
                   <div key={result.label} className="flex flex-col-reverse justify-end bg-background p-5">
                     <dt className="mt-2 text-sm leading-relaxed text-muted-foreground">{result.label}</dt>
@@ -30,7 +30,8 @@ export function Experience() {
               <ul className="mt-6 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground">
                 <li>Desenvolvimento de temas, plugins, funcionalidades e integrações em PHP, Laravel, WordPress e MySQL, incluindo autenticação, regras de negócio e persistência de dados.</li>
                 <li>Implantação e migração de portais com GitLab, Docker e OKD, incluindo configuração de ambientes e armazenamento compatível com S3.</li>
-                <li>Documentação técnica, indexação com Search Console, acessibilidade baseada nas WCAG, automação com Google Apps Script e treinamento interno sobre Git, Docker e OKD.</li>
+                <li>Documentação técnica, indexação com Search Console, acessibilidade baseada nas WCAG, automação com Google Apps Script.</li>
+                <li>Capacitação de clientes e usuários no uso do WordPress e realização de um treinamento técnico interno sobre Git, Docker e OKD.</li>
               </ul>
               <a href={socialLinks.linkedin} target="_blank" rel="noreferrer" className="text-link mt-8 inline-flex items-center gap-2 text-sm font-medium">Ver trajetória completa no LinkedIn <ArrowUpRight className="size-4" aria-hidden="true" /></a>
             </div>
