@@ -10,9 +10,9 @@ export function HeroVisual() {
       </div>
       <figcaption className="portrait-caption">
         <dl>
-          <div><dt>Atuação atual</dt><dd>Sites e sistemas na SEMIT</dd></div>
-          <div><dt>Formação</dt><dd>ADS · UCSAL · 4/5</dd></div>
-          <div><dt>Interesses</dt><dd>AIED, sistemas de IA e ambiente web</dd></div>
+          <div><dt>Atuação atual</dt><dd>Desenvolvimento de software · SEMIT</dd></div>
+          <div><dt>Formação</dt><dd>ADS · UCSAL · conclusão em 2028</dd></div>
+          <div><dt>Foco técnico</dt><dd>Backend, automação e IA aplicada</dd></div>
         </dl>
       </figcaption>
     </figure>

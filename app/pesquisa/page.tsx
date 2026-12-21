@@ -55,9 +55,9 @@ export default function ResearchPage() {
       <section className="research-section editorial-status" id="publicacao" aria-labelledby="publication-heading">
         <h2 id="publication-heading">Situação editorial</h2>
         <dl>
-          <div><dt>XXIII SARU</dt><dd>Artigo aceito e apresentado. Publicação nos anais pendente.</dd></div>
+          <div><dt>XXIII SARU</dt><dd>Artigo aceito, apresentado e publicado nos anais do XXIII SARU. Link oficial a inserir.</dd></div>
           <div><dt>Revista SEP</dt><dd>Artigo selecionado para publicação. Edição oficial pendente.</dd></div>
-          <div><dt>DOI</dt><dd>Ainda sem DOI. Os links oficiais serão adicionados assim que estiverem disponíveis.</dd></div>
+          <div><dt>DOI</dt><dd>DOI ainda pendente. Os links oficiais serão adicionados assim que estiverem disponíveis.</dd></div>
         </dl>
         <p>Esta página apresenta uma extensão digital e educativa do estudo. A disponibilização do PDF, identificado como manuscrito do autor, depende de autorização editorial.</p>
       </section>
