@@ -32,7 +32,7 @@ export function About() {
                 <li>Fortinet Certified Fundamentals in Cybersecurity (2025)</li>
                 <li>Getting Started in Cybersecurity 3.0</li>
                 <li>Introduction to the Threat Landscape 3.0</li>
-                <li>Inglês intermediário · leitura de documentação técnica</li>
+                <li>Inglês intermediário · leitura de documentação técnica · certificado de conclusão do curso de inglês do Duolingo</li>
               </ul>
             </Reveal>
           </div>
