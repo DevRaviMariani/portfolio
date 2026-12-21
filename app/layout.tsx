@@ -7,8 +7,8 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
-const title = "Ravi Mariani | Desenvolvedor de Software";
-const description = "Portfólio de Ravi Mariani, desenvolvedor de software com atuação em aplicações web, sistemas e exploração de soluções com Inteligência Artificial.";
+const title = "Ravi Mariani | Desenvolvedor de Software Backend";
+const description = "Portfólio de Ravi Mariani: desenvolvimento backend com PHP, Python e SQL, sistemas web, automação, DevOps e pesquisa acadêmica.";
 export const metadata: Metadata = {
   metadataBase: new URL(`${siteUrl}/`),
   title,
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "./" },
   applicationName: "Portfólio Ravi Mariani",
   authors: [{ name: "Ravi Mariani", url: "https://github.com/DevRaviMariani" }],
-  keywords: ["Ravi Mariani", "desenvolvedor de software", "desenvolvimento web", "PHP", "WordPress", "Salvador", "inteligência artificial"],
+  keywords: ["Ravi Mariani", "desenvolvedor de software", "desenvolvimento web", "PHP", "Python", "Laravel", "Django", "SQL", "WordPress", "Docker", "OKD", "backend", "automação", "Salvador", "inteligência artificial"],
   openGraph: { type: "website", locale: "pt_BR", title, description, siteName: "Ravi Mariani" },
   twitter: { card: "summary_large_image", title, description },
 };

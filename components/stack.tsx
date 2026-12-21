@@ -1,8 +1,11 @@
-import { Braces, BrainCircuit, GraduationCap, MessageSquareText, Sparkles } from "lucide-react";
+import { Braces, BrainCircuit, GraduationCap, MessageSquareText, Sparkles, Eye, Workflow, Server, Database } from "lucide-react";
 import {
   SiBootstrap,
   SiCss,
   SiFigma,
+  SiDocker,
+  SiDjango,
+  SiGitlab,
   SiGit,
   SiGithub,
   SiHtml5,
@@ -40,6 +43,13 @@ const technologyIcons = {
   Git: SiGit,
   GitHub: SiGithub,
   Figma: SiFigma,
+  Django: SiDjango,
+  GitLab: SiGitlab,
+  Docker: SiDocker,
+  OKD: Server,
+  S3: Database,
+  "Visão computacional": Eye,
+  Automação: Workflow,
 } as const;
 
 export function Stack() {
