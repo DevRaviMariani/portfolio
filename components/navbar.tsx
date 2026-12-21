@@ -143,7 +143,7 @@ export function Navbar() {
 
         <div id="mobile-menu" className={cn("fixed inset-x-0 top-18 z-40 -translate-y-[calc(100%+5rem)] border-b border-border bg-background px-5 shadow-2xl transition-transform duration-300 lg:hidden", open && "translate-y-0")} aria-hidden={!open} inert={!open}>
           <div className="flex flex-col border-t border-border">
-            {navigation.map((item, index) => (
+            {navigation.map((item) => (
               <Link
                 key={item.href}
                 href={item.href.startsWith("#") ? `/${item.href}` : item.href}
@@ -153,10 +153,6 @@ export function Navbar() {
                 className="group flex min-h-16 items-center justify-between border-b border-border text-xl font-medium"
               >
                 <span>
-                  <span className="mr-4 font-mono text-xs text-accent">
-                    0{index + 1}
-                  </span>
-
                   {item.label}
                 </span>
 

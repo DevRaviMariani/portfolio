@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { HeroVisual } from "@/components/hero-visual";
 import Link from "next/link";
@@ -15,11 +15,11 @@ export function Hero() {
           Backend, sistemas web <span className="text-muted-foreground">e automação.</span>
         </p>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-          Desenvolvo e mantenho aplicações com PHP, Python e SQL. Minha trajetória combina experiência em sistemas institucionais, implantação de aplicações, automação e pesquisa acadêmica.
+          Desenvolvo soluções backend com PHP, Python e SQL, com experiência em sistemas institucionais, implantação de aplicações e pesquisa em tecnologia.
         </p>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <Button asChild>
-            <a href="#sobre">Conheça minha trajetória <ArrowDown className="size-4" aria-hidden="true" /></a>
+            <Link href="/projetos/">Ver projetos <ArrowUpRight className="size-4" aria-hidden="true" /></Link>
           </Button>
           <Button asChild variant="outline">
             <a href="https://www.linkedin.com/in/ravi-mariani-75146231b/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight className="size-4" aria-hidden="true" /></a>
@@ -27,7 +27,7 @@ export function Hero() {
         </div>
         <Link className="mt-7 inline-flex min-h-11 items-center gap-2 font-medium text-accent underline underline-offset-4" href="/pesquisa/">Explorar minha pesquisa <ArrowUpRight className="size-4" aria-hidden="true" /></Link>
         <div className="mt-7 flex flex-wrap gap-5 text-sm font-medium">
-          <Link className="text-link" href="/projetos/">Conheça meus projetos</Link>
+          <Link className="text-link" href="/#experiencia">Experiência profissional</Link>
           <a className="text-link" href="https://github.com/DevRaviMariani" target="_blank" rel="noreferrer">GitHub</a>
         </div>
       </div>

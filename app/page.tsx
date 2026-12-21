@@ -11,10 +11,10 @@ export default function Home() {
     <main id="conteudo" tabIndex={-1}>
       <Hero />
       <About />
-      <Expertise />
-      <Projects />
-      <Stack />
       <Experience />
+      <Projects />
+      <Expertise />
+      <Stack />
       <Contact />
     </main>
   );

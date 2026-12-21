@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Projects } from "@/components/projects";
 
 const title = "Projetos | Ravi Mariani";
-const description = "Projetos de Ravi Mariani: Chess Bot em Python, portfólio Next.js, sistema de avaliação de desempenho e engenharia de software.";
+const description = "Projetos de Ravi Mariani: SAD SMART, Terreiros em Laravel, Chess Bot em Python, sistemas institucionais e pesquisa acadêmica.";
 
 export const metadata: Metadata = {
   title,

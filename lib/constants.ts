@@ -1,19 +1,16 @@
 export const navigation = [
   { label: "Sobre", href: "#sobre" },
-  { label: "Atuação", href: "#atuacao" },
+  { label: "Experiência", href: "#experiencia" },
   { label: "Projetos", href: "/projetos/" },
   { label: "Pesquisa", href: "/pesquisa/" },
   { label: "Stack", href: "#stack" },
-  { label: "Experiência", href: "#experiencia" },
   { label: "Contato", href: "#contato" },
 ] as const;
 
 export const socialLinks = {
   github: "https://github.com/DevRaviMariani",
   linkedin: "https://www.linkedin.com/in/ravi-mariani-75146231b/",
-  instagram: "https://www.instagram.com/devravimariani/",
   email: "mailto:ravibrandao22@gmail.com",
-  whatsapp: "https://wa.me/5571993416664",
   portfolio: "https://devravimariani.vercel.app/",
 } as const;
 
