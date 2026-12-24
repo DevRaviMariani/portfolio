@@ -18,8 +18,8 @@ const projects: Project[] = [
   {
     name: "SAD SMART — Sistema de Avaliação de Desempenho",
     context: "SEMIT · Sistema institucional",
-    description: "Desenvolvimento e evolução de um sistema de avaliação com autenticação, perfis de acesso, regras de negócio, registros de atividades e gestão de etapas. A solução original utiliza PHP, WordPress e MySQL; o trabalho de engenharia de software incluiu migração para Python/Django com auxílio de IA. O código e os dados institucionais não são públicos.",
-    technologies: ["PHP", "WordPress", "MySQL", "Python", "Django"],
+    description: "Desenvolvimento e evolução de um sistema de avaliação com autenticação, perfis de acesso, regras de negócio, registros de atividades e gestão de etapas. A solução utiliza PHP, WordPress e MySQL. O código e os dados institucionais não são públicos.",
+    technologies: ["PHP", "WordPress", "MySQL"],
   },
   {
     name: "Terreiros — Portal institucional",
