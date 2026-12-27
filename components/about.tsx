@@ -15,7 +15,7 @@ export function About() {
         <div className="grid gap-14 lg:grid-cols-[1.05fr_.95fr] lg:gap-24">
           <Reveal className="space-y-6 text-lg leading-relaxed text-muted-foreground">
             <p><strong className="font-medium text-foreground">Técnico em Desenvolvimento de Sistemas pelo SENAI</strong> e graduando em Análise e Desenvolvimento de Sistemas na Universidade Católica do Salvador (UCSAL).</p>
-            <p>Desde julho de 2025, atuo como estagiário de desenvolvimento de software na Secretaria Municipal de Inovação e Tecnologia (SEMIT), com experiência prática em <strong className="font-medium text-foreground">aplicações web, WordPress, PHP, JavaScript e bancos de dados</strong>.</p>
+            <p>Desde julho de 2025, atuo como estagiário de desenvolvimento de software com experiência prática em <strong className="font-medium text-foreground">aplicações web, WordPress, PHP, JavaScript e bancos de dados</strong>.</p>
             <p>Meu foco é <strong className="font-medium text-foreground">backend, automação com Python e engenharia de software</strong>. Tenho vivência em implantação com GitLab, Docker e OKD e desenvolvo experimentos com visão computacional e IA aplicada. Também realizo pesquisa acadêmica sobre infraestrutura digital urbana e mantenho o interesse em IA na educação.</p>
           </Reveal>
           <div className="border-t border-border">

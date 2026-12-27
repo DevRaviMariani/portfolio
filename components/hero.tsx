@@ -15,7 +15,7 @@ export function Hero() {
           Backend, sistemas web <span className="text-muted-foreground">e automação.</span>
         </p>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-          Desenvolvo soluções backend com PHP, Python e SQL, com experiência em sistemas institucionais, implantação de aplicações e pesquisa em tecnologia.
+          Desenvolvo soluções backend com PHP, Python e SQL, com experiência em sistemas web, implantação de aplicações e pesquisa em tecnologia.
         </p>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <Button asChild>
