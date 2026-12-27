@@ -15,7 +15,7 @@ export function Hero() {
           Backend, sistemas web <span className="text-muted-foreground">e automação.</span>
         </p>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-          Desenvolvo soluções backend com PHP, Python e SQL, com experiência em sistemas institucionais, implantação de aplicações e pesquisa em tecnologia.
+          Desenvolvo soluções backend com PHP, Python e SQL, com experiência em sistemas web, implantação de aplicações e pesquisa em tecnologia.
         </p>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <Button asChild>
@@ -25,7 +25,7 @@ export function Hero() {
             <a href="https://www.linkedin.com/in/ravi-mariani-75146231b/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight className="size-4" aria-hidden="true" /></a>
           </Button>
         </div>
-        <a className="mt-5 inline-flex min-h-11 items-center gap-2 font-medium text-accent underline underline-offset-4" href="/Curriculo_Ravi_Mariani_Consolidado.pdf" download>Baixar currículo (PDF) <ArrowUpRight className="size-4" aria-hidden="true" /></a>
+        <Link className="mt-5 inline-flex min-h-11 items-center gap-2 font-medium text-accent underline underline-offset-4" href="/#contato">Solicitar currículo <ArrowUpRight className="size-4" aria-hidden="true" /></Link>
         <Link className="mt-7 inline-flex min-h-11 items-center gap-2 font-medium text-accent underline underline-offset-4" href="/pesquisa/">Explorar minha pesquisa <ArrowUpRight className="size-4" aria-hidden="true" /></Link>
         <div className="mt-7 flex flex-wrap gap-5 text-sm font-medium">
           <Link className="text-link" href="/#experiencia">Experiência profissional</Link>

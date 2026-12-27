@@ -16,43 +16,11 @@ type Project = {
 
 const projects: Project[] = [
   {
-    name: "SAD SMART — Sistema de Avaliação de Desempenho",
-    context: "SEMIT · Sistema institucional",
-    description: "Desenvolvimento e evolução de um sistema de avaliação com autenticação, perfis de acesso, regras de negócio, registros de atividades e gestão de etapas. A solução original utiliza PHP, WordPress e MySQL; o trabalho de engenharia de software incluiu migração para Python/Django com auxílio de IA. O código e os dados institucionais não são públicos.",
-    technologies: ["PHP", "WordPress", "MySQL", "Python", "Django"],
-  },
-  {
-    name: "Terreiros — Portal institucional",
-    context: "SEMIT · Desenvolvimento web",
-    description: "Desenvolvimento e publicação de portal institucional em Laravel, com interface responsiva em HTML, CSS, Bootstrap e JavaScript e integração com WordPress.",
-    technologies: ["Laravel", "PHP", "WordPress", "Bootstrap", "JavaScript"],
-    href: "https://terreiros.salvador.ba.gov.br",
-    linkLabel: "Acessar portal",
-  },
-  {
     name: "Chess Bot",
     context: "Projeto pessoal · Automação",
     description: "Experimento de automação Android que integra captura de tela, reconhecimento das peças por visão computacional, representação FEN, análise de posições com Stockfish e execução de jogadas com ADB.",
     technologies: ["Python", "OpenCV", "Python-Chess", "ADB", "Stockfish"],
     repository: "chess_bot_duolingo",
-  },
-  {
-    name: "Plugin de horários de coleta",
-    context: "SEMIT · LIMPURB",
-    description: "Desenvolvimento de plugin em PHP para WordPress que reúne consulta de horários de coleta e formulário para recebimento de informações.",
-    technologies: ["PHP", "WordPress", "Formulários"],
-  },
-  {
-    name: "Consulta Pública",
-    context: "SEMIT · FMLF",
-    description: "Solução de consulta pública integrada ao site institucional, com templates próprios, conteúdo administrável e categorias para interação do público.",
-    technologies: ["PHP", "WordPress", "HTML", "CSS"],
-  },
-  {
-    name: "CIPA — Sistema de apoio eleitoral",
-    context: "SEMIT · Sistema institucional",
-    description: "Participação no desenvolvimento de aplicação web de apoio à organização do processo eleitoral interno, incluindo gestão de participantes e acompanhamento das etapas. Sem divulgação de código ou dados internos.",
-    technologies: ["Desenvolvimento web", "Regras de negócio"],
   },
   {
     name: "Portfólio profissional",
@@ -65,15 +33,8 @@ const projects: Project[] = [
   },
 ];
 
-const institutionalSites = [
-  { name: "Conecta Salvador", url: "https://conecta.salvador.ba.gov.br" },
-  { name: "Mobilidade no Carnaval", url: "https://mobilidadenocarnaval.salvador.ba.gov.br" },
-  { name: "Maio Amarelo", url: "https://maioamarelo.salvador.ba.gov.br" },
-];
-
 export function Projects({ standalone = false }: { standalone?: boolean }) {
   const ProjectTitle = standalone ? "h2" : "h3";
-  const visibleProjects = standalone ? projects : projects.slice(0, 3);
   return (
     <section id="projetos" className="section-space scroll-mt-16">
       <div className="container-shell">
@@ -81,12 +42,12 @@ export function Projects({ standalone = false }: { standalone?: boolean }) {
           {standalone ? (
             <div className="mb-10 max-w-3xl">
               <h1 className="text-5xl font-medium tracking-tight sm:text-7xl">Projetos</h1>
-              <p className="mt-4 text-lg text-muted-foreground">Sistemas institucionais, aplicações web e projetos pessoais de engenharia de software.</p>
+              <p className="mt-4 text-lg text-muted-foreground">Projetos pessoais de engenharia de software e produção acadêmica.</p>
             </div>
-          ) : <SectionHeading number="03" label="PROJETOS" title="Projetos em destaque" description="Trabalhos que demonstram minha experiência com backend, integração e automação." />}
+          ) : <SectionHeading number="03" label="PROJETOS" title="Projetos em destaque" description="Projetos pessoais que demonstram minha experiência com desenvolvimento web e automação." />}
         </Reveal>
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {visibleProjects.map((project) => (
+        <div className="grid gap-6 md:grid-cols-2">
+          {projects.map((project) => (
             <Reveal key={project.name} {...(standalone ? { initial: false as const } : {})} className="h-full">
               <article className="flex h-full flex-col rounded-xl border border-border bg-background p-6 sm:p-8">
                 <p className="font-mono text-xs uppercase tracking-[.1em] text-accent">{project.context}</p>
@@ -105,15 +66,6 @@ export function Projects({ standalone = false }: { standalone?: boolean }) {
         </div>
         {standalone ? (
           <>
-            <Reveal initial={false}>
-              <section className="mt-12 border-t border-border pt-8" aria-labelledby="sites-heading">
-                <h2 id="sites-heading" className="text-2xl font-medium">Sites institucionais</h2>
-                <p className="mt-3 text-muted-foreground">Portais públicos em que participei do desenvolvimento ou evolução.</p>
-                <ul className="mt-5 grid gap-3 sm:grid-cols-3">
-                  {institutionalSites.map((site) => <li key={site.name}><a href={site.url} target="_blank" rel="noreferrer" className="flex min-h-16 items-center justify-between gap-3 rounded-lg border border-border px-4 text-sm font-medium transition-colors hover:text-accent">{site.name}<ArrowUpRight className="size-4 shrink-0" aria-hidden="true" /></a></li>)}
-                </ul>
-              </section>
-            </Reveal>
             <Reveal initial={false}>
               <section className="mt-10 border-t border-border pt-8" aria-labelledby="research-project-heading">
                 <h2 id="research-project-heading" className="text-2xl font-medium">Produção acadêmica</h2>
