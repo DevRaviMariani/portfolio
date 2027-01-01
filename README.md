@@ -1,6 +1,23 @@
 # Ravi Mariani — Portfólio
 
-Portfólio em Next.js, React, TypeScript e Tailwind CSS. O site usa exportação estática.
+Portfólio pessoal de Ravi Mariani, desenvolvedor de software com foco em backend, sistemas web e automação. O site foi implementado em Next.js, React, TypeScript e Tailwind CSS, com exportação estática.
+
+- [Portfólio na Vercel](https://devravimariani.vercel.app/)
+- [Projetos](https://devravimariani.vercel.app/projetos/)
+- [Pesquisa acadêmica](https://devravimariani.vercel.app/pesquisa/)
+- [Currículo público (PDF)](https://devravimariani.vercel.app/Curriculo_Ravi_Mariani_Publico.pdf)
+
+## Como o projeto está organizado
+
+| Área | Evidência no repositório |
+| --- | --- |
+| Página inicial, navegação e conteúdo | [app/page.tsx](app/page.tsx), [components/navbar.tsx](components/navbar.tsx) e [components/hero.tsx](components/hero.tsx) |
+| Projetos pessoais e produção acadêmica | [app/projetos/page.tsx](app/projetos/page.tsx) e [components/projects.tsx](components/projects.tsx) |
+| Visualização da pesquisa | [app/pesquisa/page.tsx](app/pesquisa/page.tsx), [components/research/](components/research/) e [lib/research-data.ts](lib/research-data.ts) |
+| SEO e metadados | [app/layout.tsx](app/layout.tsx), [app/sitemap.ts](app/sitemap.ts) e [app/robots.ts](app/robots.ts) |
+| Exportação e publicação | [next.config.ts](next.config.ts) e [workflow do GitHub Pages](.github/workflows/deploy-pages.yml) |
+
+O código deste repositório permite inspecionar a implementação do portfólio e da extensão digital da pesquisa. A página de projetos também descreve experimentos pessoais; suas descrições não equivalem a testes executados aqui. Os dados de pesquisa disponibilizados no site são agregados. O PDF público é a versão destinada à apresentação profissional no portfólio.
 
 ## Desenvolvimento local
 
@@ -29,10 +46,14 @@ O build gera `out/`. Para testar a exportação em um servidor estático local, 
 - A conferência reproduziu 192 registros atuais, 73 bairros com registros, 98 sem registros, 179 ocorrências em praças ou largos, população total de 2.418.518 e área de 303,730 km². Spearman foi recalculado com postos médios nos empates para a amostra completa, para bairros com presença e para o cenário de omissão dos oito registros próximos a divisas.
 - A leitura do CSV histórico com um parser que respeita quebras de linha em campos registra 246 ocorrências documentais, 192 atuais e 54 antigas, conforme o manuscrito. O manifesto SHA-256 confere para todos os sete arquivos relacionados que acompanham o ZIP. Seis outros nomes do manifesto não estavam no pacote.
 - Os únicos dados empíricos entregues ao navegador são contagens agregadas, totais territoriais e geometrias de bairros. A exportação exclui planilhas, coordenadas de pontos do cadastro, identificadores internos, hosts, endereços e anexos editoriais.
-- A situação de aceite, apresentação e seleção foi informada pelo autor. Os links dos anais, da Revista SEP e o DOI devem ser preenchidos quando houver publicação oficial. O PDF fornecido é o **manuscrito do autor**. As [diretrizes da Revista SEP](https://revistasep.org.br/index.php/SEP/about/submissions) exigem ineditismo. Confirme por escrito com o periódico e com o [XXIII SARU](https://www.even3.com.br/s/eventos/xxiii-saru-747808/) que a versão pode ser hospedada no portfólio. Depois da autorização, revise eventuais dados pessoais e metadados, nomeie o arquivo como manuscrito do autor e adicione o link na seção Situação editorial.
+- A situação de aceite, apresentação e seleção foi informada pelo autor. Os links dos anais, da Revista SEP e o DOI devem ser preenchidos quando houver publicação oficial. O PDF do artigo, distinto do currículo público, é o **manuscrito do autor** e não está incluído neste repositório. As [diretrizes da Revista SEP](https://revistasep.org.br/index.php/SEP/about/submissions) exigem ineditismo. Confirme por escrito com o periódico e com o [XXIII SARU](https://www.even3.com.br/s/eventos/xxiii-saru-747808/) que a versão pode ser hospedada no portfólio. Depois da autorização, revise eventuais dados pessoais e metadados, nomeie o arquivo como manuscrito do autor e adicione o link na seção Situação editorial.
 
-## Git e Vercel
+## Publicação e manutenção
 
-A alteração está na branch local `codex/portfolio-pesquisa`. Para revisar e registrar a mudança localmente, use `git status`, `git diff` e `git add` para selecionar os arquivos do portfólio. Em seguida, registre os arquivos selecionados com `git commit -m "Atualiza portfólio e adiciona página de pesquisa"`.
+A branch `main` reúne a versão publicada. Para melhorias, crie uma branch a partir de `main`, confira o diff, execute lint, verificação de tipos e build e abra um pull request. Confirme que não há conflitos nem falhas relevantes antes de integrar.
 
-**Apenas após autorização de publicação**, envie a branch com `git push -u origin codex/portfolio-pesquisa` e abra um pull request para `main`. O envio de uma branch pode disparar uma prévia na Vercel quando a integração Git estiver habilitada. Verifique o acesso às prévias antes do envio. A integração de produção da Vercel usa o projeto Next.js existente e deve servir `https://devravimariani.vercel.app/`. Configure `NEXT_PUBLIC_SITE_URL` com esse domínio caso o projeto use outra URL de produção como padrão nos metadados. Verifique as três rotas e o sitemap na prévia autorizada antes de aprovar a publicação. A automação existente também publica no GitHub Pages após mudanças em `main`, usando o prefixo `/portfolio`.
+- **Vercel:** o destino principal é [devravimariani.vercel.app](https://devravimariani.vercel.app/). Quando necessário, configure `NEXT_PUBLIC_SITE_URL` com a URL de produção para os metadados.
+- **GitHub Pages:** [devravimariani.github.io/portfolio](https://devravimariani.github.io/portfolio/). O workflow é acionado em alterações de `main` e usa `GITHUB_ACTIONS=true` no build, habilitando o prefixo `/portfolio`.
+- **Verificação:** confira as rotas inicial, projetos e pesquisa, os arquivos sitemap e robots e o download do currículo em ambos os destinos. O [histórico de execuções](https://github.com/DevRaviMariani/portfolio/actions) permite verificar o resultado da publicação no GitHub Pages.
+
+Novas versões de currículo público, trabalhos de origem incerta e materiais cuja publicação dependa de autorização não devem ser adicionados sem a revisão aplicável.
